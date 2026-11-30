@@ -39,7 +39,7 @@ function renderBlock(block, index) {
     case 'bmet-note':
       return (
         <div key={index} className="bmet-note">
-          <strong>BME Bench Note:</strong> {block.text}
+          {block.text}
         </div>
       )
     default:
@@ -91,11 +91,7 @@ export default function SplitWorkspace({
                   </div>
                 )}
 
-                {step.bmetNote && (
-                  <div className="bmet-note">
-                    <strong>BME Bench Note:</strong> {step.bmetNote}
-                  </div>
-                )}
+                {step.bmetNote && <div className="bmet-note">{step.bmetNote}</div>}
               </div>
             )}
           </div>
