@@ -1,4 +1,4 @@
-import { module1Physics } from './module-1-physics'
+import { module1Physics } from './module1-physics'
 
 export const ventilatorCourse = {
   id: 'ventilators',
