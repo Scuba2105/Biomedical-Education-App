@@ -60,7 +60,14 @@ export const lesson1Pressure = {
             'level of gas remaining in the cylinder, though the gauge is only accurate near room ' +
             'temperature—a cold cylinder will read artificially low, while a warm cylinder will read ' +
             'artificially high.'
-        }
+        },
+        {
+          type: 'image',
+          src: '/images/module-1/pressure-regulator.jpg',
+          alt: 'Medical gas cylinder with pressure regulator',
+          caption:
+            'Figure 1.2: Pressure regulator for medical gas cylinder, which steps down high cylinder pressure and indicates remaining gas volume. Regulators are essential for safe and effective delivery of medical gases.'
+        },
       ]
     },
 
