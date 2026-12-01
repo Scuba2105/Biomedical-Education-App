@@ -39,7 +39,7 @@ export const lesson1GasProperties = {
           type: 'bmet-note',
           text:
             'Because gases are compressible while liquids are virtually incompressible, ventilators ' +
-            'must compensate for gas compressing inside flexible patient tubing—whereas liquid ' +
+            'must compensate for gas compressing inside patient tubing—whereas liquid ' +
             'pressures in infusion pumps transmit almost instantaneously. On a practical note, this is ' +
             'why infusion devices are always primed with water for occlusion pressure testing; using ' +
             'air forces you to wait while the trapped gas slowly compresses before registering on the ' +

@@ -43,7 +43,7 @@ export const lesson0Intro = {
           type: 'bmet-note',
           text:
             'No prior knowledge is required for this module. As with any of these learning modules, ' +
-            'if you feel any topic is too basic, you can freely navigate through the material as you see fit. Once you ' +
+            'if you feel any topic is too basic or you already understand it, you can freely navigate through the material as you see fit. Once you ' +
             'gain an understanding of these physical principles, you will see in the remaining modules ' +
             'how they apply to clinical lung mechanics and ventilator architecture.'
         }

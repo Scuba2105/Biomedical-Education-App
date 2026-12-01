@@ -104,7 +104,7 @@ export default function SplitWorkspace({
           ) : (
             <div className="sandbox-slot">
               <span>Interactive Canvas</span>
-              <small>Attach a labId to this step to display a simulator or exercise.</small>
+              <small>There is no interactive lab assigned to this lesson.</small>
             </div>
           )}
         </section>
