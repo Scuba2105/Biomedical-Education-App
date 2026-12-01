@@ -3,7 +3,52 @@ export const lesson1GasProperties = {
   title: '1. Gas Properties & Behavior',
   steps: [
     // =========================================================================
-    // STEP 1: WHAT IS PRESSURE?
+    // STEP 1: States of Matter
+    // =========================================================================
+    {
+      id: 'states-of-matter',
+      title: 'States of Matter',
+      type: 'theory',
+      blocks: [
+        {
+          type: 'paragraph',
+          text:
+            'Matter exists in three primary states: solid, liquid, and gas. The physical properties ' +
+            'of each state depend on the balance between intermolecular forces and kinetic theory, ' +
+            'which states that all atoms and molecules are in constant motion. These concepts will ' +
+            'recur throughout later lessons on gas properties and behavior.'
+        },
+        {
+          type: 'paragraph',
+          text:
+            'In solids, strong molecular bonds store most internal energy as potential energy. These ' +
+            'rigid bonds lock molecules into a fixed shape and volume, limiting their movement to ' +
+            'tiny vibrations. Liquids sit in the middle—intermolecular forces are weak enough for ' +
+            'molecules to slide past one another and flow, yet strong enough to maintain a fixed volume. ' +
+            'We will cover liquid properties in more detail in another lesson; for now, we will focus on gases.'
+        },
+        {
+          type: 'paragraph',
+          text:
+            'Gases have the weakest intermolecular forces of all three states, meaning almost all of ' +
+            'their internal energy exists as molecular kinetic energy. Because molecules move freely ' +
+            'without attractive bonds holding them together, gases are highly compressible, flow ' +
+            'easily, and expand to completely fill any container they occupy.'
+        },
+        {
+          type: 'bmet-note',
+          text:
+            'Because gases are compressible while liquids are virtually incompressible, ventilators ' +
+            'must compensate for gas compressing inside flexible patient tubing—whereas liquid ' +
+            'pressures in infusion pumps transmit almost instantaneously. On a practical note, this is ' +
+            'why infusion devices are always primed with water for occlusion pressure testing; using ' +
+            'air forces you to wait while the trapped gas slowly compresses before registering on the ' +
+            'pressure meter.'
+        }
+      ]
+    },
+    // =========================================================================
+    // STEP 2: WHAT IS PRESSURE?
     // =========================================================================
     {
       id: 'what-is-pressure',
@@ -67,8 +112,8 @@ export const lesson1GasProperties = {
           alt: 'Medical gas cylinder with pressure regulator',
           caption:
             'Figure 1.2: Pressure regulator for medical gas cylinder, which steps down high cylinder pressure and indicates remaining gas volume. Regulators are essential for safe and effective delivery of medical gases.'
-        },
+        }
       ]
-    }    
+    }
   ]
 }
