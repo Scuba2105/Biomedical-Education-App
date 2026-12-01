@@ -48,6 +48,61 @@ export const lesson1GasProperties = {
       ]
     },
     // =========================================================================
+    // STEP: WHY ARE MEDICAL GASES IN A GASEOUS STATE?
+    // =========================================================================
+    {
+      id: 'why-gaseous-state',
+      title: 'Why Are Medical Gases in a Gaseous State?',
+      type: 'theory',
+      labId: 'cylinder-phase-lab', // Dedicated interactive O2 vs. N2O cylinder lab
+      blocks: [
+        {
+          type: 'paragraph',
+          text:
+            'It seems obvious that oxygen and medical air exist as gases at room temperature, but ' +
+            'why are they even in the gaseous state. The answer comes down to two physical properties ' +
+            'of the substance: boiling point and critical temperature.'
+        },
+        {
+          type: 'subheading',
+          text: 'Boiling Point & Critical Temperature'
+        },
+        {
+          type: 'paragraph',
+          text:
+            'Oxygen boils at -183°C and nitrogen boils at -196°C. A 20°C hospital room is over 200 ' +
+            'degrees hotter than their boiling points, meaning their molecules carry far too much ' +
+            'kinetic energy for weak intermolecular forces to pull them into a liquid.'
+        },
+        {
+          type: 'paragraph',
+          text:
+            'Every substance also has a critical temperature—a thermal ceiling above which no ' +
+            'amount of pressure can force it into a liquid. Because oxygen (-118°C) and nitrogen ' +
+            '(-147°C) have critical temperatures far below ambient room temperature, compressing ' +
+            'them inside a cylinder simply packs them into a dense, high-pressure gas.'
+        },
+        {
+          type: 'list',
+          items: [
+            'Oxygen (O₂): Boiling point -183°C | Critical temp -118°C → Remains a pure compressed gas at 20°C.',
+            'Nitrogen (N₂): Boiling point -196°C | Critical temp -147°C → Remains a pure compressed gas at 20°C.',
+            'Nitrous Oxide (N₂O): Boiling point -88.5°C | Critical temp 36.4°C → Liquefies under cylinder pressure at 20°C.',
+            'Carbon Dioxide (CO₂): Sublimation point -78.5°C | Critical temp 31.1°C → Liquefies under cylinder pressure at 20°C.'
+          ]
+        },
+        {
+          type: 'bmet-note',
+          text:
+            'Because N₂O and CO₂ have critical temperatures above room temperature, high-pressure ' +
+            'cylinders hold a pool of liquid topped by saturated vapor. As gas is drawn off, liquid ' +
+            'boils to replace it—keeping the pressure gauge flat (~5,135 kPa / 745 psi for N₂O) ' +
+            'until all liquid is gone. Technicians must weigh liquefied cylinders rather than ' +
+            'relying on pressure gauges to determine remaining contents.'
+        }
+      ]
+    },
+    // =========================================================================
     // STEP 2: WHAT IS PRESSURE?
     // =========================================================================
     {
