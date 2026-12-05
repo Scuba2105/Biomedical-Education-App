@@ -48,7 +48,7 @@ export const lesson1GasProperties = {
       ]
     },
     // =========================================================================
-    // STEP: Changes of State
+    // STEP 2: Changes of State
     // =========================================================================
     {
       id: 'changes-of-state',
@@ -72,7 +72,7 @@ export const lesson1GasProperties = {
           items: [
             'Melting & Freezing (Solid ↔ Liquid): Adding heat to solids can break rigid lattice bonds to form a liquid; removing heat from liquids allows molecules to bond to form a solid.',
             'Boiling, Evaporation & Condensation (Liquid ↔ Gas): Liquids turn into gas either slowly at the surface through evaporation, or rapidly throughout the liquid by boiling if enough heat is added; removing heat changes gas into liquid through condensation.',
-            'Sublimation & Deposition (Solid ↔ Gas): Transitioning directly between solid and gas without passing through a liquid phase.'
+            'Sublimation & Deposition (Solid ↔ Gas): Transitioning directly between solid and gas without passing through a liquid phase. This occurs when the molecules in the solid state have enough kinetic energy to break free of their bonds and escape into the gas phase, while remaining below the substance’s melting point. Conversely, deposition occurs when gas molecules lose enough kinetic energy to bond directly into a solid.'
           ]
         },
         {
@@ -90,6 +90,7 @@ export const lesson1GasProperties = {
             'Ventilator Circuit "Rainout" (Condensation): When warm, saturated gas travels through cooler room-temperature tubing, water vapor loses kinetic energy and condenses into liquid water—which can flood unheated flow sensors or trigger false occlusion alarms. ' +
               'This is why heater wires are used in both inspiratory and expiratory circuits to maintain air temperature above the dew point.',
             'Bulk Liquid Oxygen / VIE Tanks (Boiling): Hospitals store large oxygen reserves as a cryogenic liquid at -183°C inside vacuum-insulated vessels. As gas is drawn into the hospital pipeline, liquid oxygen absorbs ambient heat through vaporizer coils and boils into gas.',
+            'Dry Ice Shipping (Sublimation): Carbon dioxide is stored as a solid at -78.5°C and sublimates directly into gas at room temperature. This allows pathology labs, pharmacies and blood banks to keep samples cold during transport without potential for water damage. Understanding this completely requires some more advanced concepts discussed in later lessons.'
           ]
         },
         {
@@ -112,13 +113,13 @@ export const lesson1GasProperties = {
       ]
     },
     // =========================================================================
-    // STEP: WHY ARE MEDICAL GASES IN A GASEOUS STATE?
+    // STEP: Temperature and Thermal Energy
     // =========================================================================
     {
-      id: 'why-gaseous-state',
-      title: 'Why Are Medical Gases in a Gaseous State?',
+      id: 'temperature-and-thermal-energy',
+      title: 'temperature and Thermal Energy',
       type: 'theory',
-      labId: 'cylinder-phase-lab', // Dedicated interactive O2 vs. N2O cylinder lab
+      labId: '',
       blocks: [
         {
           type: 'paragraph',
@@ -126,43 +127,6 @@ export const lesson1GasProperties = {
             'It seems obvious that oxygen and medical air exist as gases at room temperature, but ' +
             'why are they even in the gaseous state. The answer comes down to two physical properties ' +
             'of the substance: boiling point and critical temperature.'
-        },
-        {
-          type: 'subheading',
-          text: 'Boiling Point & Critical Temperature'
-        },
-        {
-          type: 'paragraph',
-          text:
-            'Oxygen boils at -183°C and nitrogen boils at -196°C. A 20°C hospital room is over 200 ' +
-            'degrees hotter than their boiling points, meaning their molecules carry far too much ' +
-            'kinetic energy for weak intermolecular forces to pull them into a liquid.'
-        },
-        {
-          type: 'paragraph',
-          text:
-            'Every substance also has a critical temperature—a thermal ceiling above which it cannot be forced ' +
-            'into a liquid. Because oxygen (-118°C) and nitrogen (-147°C) have critical temperatures far below ' +
-            'ambient room temperature, compressing them inside a cylinder simply packs them into a dense, ' +
-            'high-pressure gas.'
-        },
-        {
-          type: 'list',
-          items: [
-            'Oxygen (O₂): Boiling point -183°C | Critical temp -118°C → Remains a pure compressed gas at 20°C.',
-            'Nitrogen (N₂): Boiling point -196°C | Critical temp -147°C → Remains a pure compressed gas at 20°C.',
-            'Nitrous Oxide (N₂O): Boiling point -88.5°C | Critical temp 36.4°C → Liquefies under cylinder pressure at 20°C.',
-            'Carbon Dioxide (CO₂): Sublimation point -78.5°C | Critical temp 31.1°C → Liquefies under cylinder pressure at 20°C.'
-          ]
-        },
-        {
-          type: 'bmet-note',
-          text:
-            'Because N₂O and CO₂ have critical temperatures above room temperature, high-pressure ' +
-            'cylinders hold a pool of liquid topped by saturated vapor. As gas is drawn off, liquid ' +
-            'boils to replace it—keeping the pressure gauge flat (~5,135 kPa / 745 psi for N₂O) ' +
-            'until all liquid is gone. Technicians must weigh liquefied cylinders rather than ' +
-            'relying on pressure gauges to determine remaining contents.'
         }
       ]
     },
@@ -231,6 +195,61 @@ export const lesson1GasProperties = {
           alt: 'Medical gas cylinder with pressure regulator',
           caption:
             'Figure 1.2: Pressure regulator for medical gas cylinder, which steps down high cylinder pressure and indicates remaining gas volume. Regulators are essential for safe and effective delivery of medical gases.'
+        }
+      ]
+    },
+    // =========================================================================
+    // Changes of State: Advanced Concepts
+    // =========================================================================
+    {
+      id: 'changes-of-state-advanced',
+      title: 'Changes of State: Advanced Concepts',
+      type: 'theory',
+      labId: 'cylinder-phase-lab', // Dedicated interactive O2 vs. N2O cylinder lab
+      blocks: [
+        {
+          type: 'paragraph',
+          text:
+            'It seems obvious that oxygen and medical air exist as gases at room temperature, but ' +
+            'why are they even in the gaseous state. The answer comes down to two physical properties ' +
+            'of the substance: boiling point and critical temperature.'
+        },
+        {
+          type: 'subheading',
+          text: 'Boiling Point & Critical Temperature'
+        },
+        {
+          type: 'paragraph',
+          text:
+            'Oxygen boils at -183°C and nitrogen boils at -196°C. A 20°C hospital room is over 200 ' +
+            'degrees hotter than their boiling points, meaning their molecules carry far too much ' +
+            'kinetic energy for weak intermolecular forces to pull them into a liquid.'
+        },
+        {
+          type: 'paragraph',
+          text:
+            'Every substance also has a critical temperature—a thermal ceiling above which it cannot be forced ' +
+            'into a liquid. Because oxygen (-118°C) and nitrogen (-147°C) have critical temperatures far below ' +
+            'ambient room temperature, compressing them inside a cylinder simply packs them into a dense, ' +
+            'high-pressure gas.'
+        },
+        {
+          type: 'list',
+          items: [
+            'Oxygen (O₂): Boiling point -183°C | Critical temp -118°C → Remains a pure compressed gas at 20°C.',
+            'Nitrogen (N₂): Boiling point -196°C | Critical temp -147°C → Remains a pure compressed gas at 20°C.',
+            'Nitrous Oxide (N₂O): Boiling point -88.5°C | Critical temp 36.4°C → Liquefies under cylinder pressure at 20°C.',
+            'Carbon Dioxide (CO₂): Sublimation point -78.5°C | Critical temp 31.1°C → Liquefies under cylinder pressure at 20°C.'
+          ]
+        },
+        {
+          type: 'bmet-note',
+          text:
+            'Because N₂O and CO₂ have critical temperatures above room temperature, high-pressure ' +
+            'cylinders hold a pool of liquid topped by saturated vapor. As gas is drawn off, liquid ' +
+            'boils to replace it—keeping the pressure gauge flat (~5,135 kPa / 745 psi for N₂O) ' +
+            'until all liquid is gone. Technicians must weigh liquefied cylinders rather than ' +
+            'relying on pressure gauges to determine remaining contents.'
         }
       ]
     }
