@@ -82,10 +82,14 @@ export const lesson1GasProperties = {
         {
           type: 'list',
           items: [
-            'Heated Ventilator Humidifiers (Vaporization): Dry wall gas enters a heated water chamber (typically 37°C–40°C), absorbing thermal energy to evaporate water vapor into the inspiratory limb so patient airways do not dry out.',
-            'Inspiratory Circuit "Rainout" (Condensation): When warm, saturated gas travels through cooler room-temperature tubing, water vapor loses kinetic energy and condenses into liquid water—which can flood unheated flow sensors or trigger false occlusion alarms.',
+            'Heated Ventilator Humidifiers (Vaporization): A heater plate transfers thermal energy ' +
+              'into a water chamber (typically 37°C–40°C), giving liquid water molecules enough kinetic energy to ' +
+              'break their intermolecular bonds and evaporate into vapor. Simultaneously, heat transfers from ' +
+              'the warm water to warm the dry incoming gas—which also increases the maximum amount of water ' +
+              'vapor that can exist in the inspiratory gas before condensing.',
+            'Ventilator Circuit "Rainout" (Condensation): When warm, saturated gas travels through cooler room-temperature tubing, water vapor loses kinetic energy and condenses into liquid water—which can flood unheated flow sensors or trigger false occlusion alarms. ' +
+              'This is why heater wires are used in both inspiratory and expiratory circuits to maintain air temperature above the dew point.',
             'Bulk Liquid Oxygen / VIE Tanks (Boiling): Hospitals store large oxygen reserves as a cryogenic liquid at -183°C inside vacuum-insulated vessels. As gas is drawn into the hospital pipeline, liquid oxygen absorbs ambient heat through vaporizer coils and boils into gas.',
-            'Steam Autoclaves (Pressure-Elevated Boiling): Sterilizers raise chamber pressure to ~200 kPa gauge (~30 psi), pushing water’s boiling point up to 121°C–134°C so high-energy steam can sterilize reusable respiratory components without boiling dry at 100°C.'
           ]
         },
         {
@@ -101,9 +105,9 @@ export const lesson1GasProperties = {
             'directly to critical temperature). When the valve is closed, the liquid and gas phases sit ' +
             'at equilibrium. The moment gas escapes rapidly, that sudden loss of pressure drops the ' +
             'liquid’s boiling point below its current temperature—causing it to boil violently throughout ' +
-            'its entire volume to replace the lost vapor. Because fast-moving molecules carry kinetic ' +
-            'energy away as they transition into vapor, the remaining liquid cools dramatically and ' +
-            'draws heat out of the cylinder walls, regulator connections, and surrounding air.'
+            'its entire volume to replace the lost vapor. Because the fastest-moving molecules carry kinetic ' +
+            'energy away as they transition into vapor, the temperature, or average kinetic energy, of the remaining liquid, ' +
+            'drops dramatically. This temperature drop draws heat out of the cylinder walls, regulator connections, and surrounding air.'
         }
       ]
     },
