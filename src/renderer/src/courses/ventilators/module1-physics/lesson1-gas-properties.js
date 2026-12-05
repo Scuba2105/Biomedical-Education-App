@@ -74,6 +74,36 @@ export const lesson1GasProperties = {
             'Boiling, Evaporation & Condensation (Liquid ↔ Gas): Liquids turn into gas either slowly at the surface through evaporation, or rapidly throughout the liquid by boiling if enough heat is added; removing heat changes gas into liquid through condensation.',
             'Sublimation & Deposition (Solid ↔ Gas): Transitioning directly between solid and gas without passing through a liquid phase.'
           ]
+        },
+        {
+          type: 'subheading',
+          text: 'Biomedical Engineering Examples'
+        },
+        {
+          type: 'list',
+          items: [
+            'Heated Ventilator Humidifiers (Vaporization): Dry wall gas enters a heated water chamber (typically 37°C–40°C), absorbing thermal energy to evaporate water vapor into the inspiratory limb so patient airways do not dry out.',
+            'Inspiratory Circuit "Rainout" (Condensation): When warm, saturated gas travels through cooler room-temperature tubing, water vapor loses kinetic energy and condenses into liquid water—which can flood unheated flow sensors or trigger false occlusion alarms.',
+            'Bulk Liquid Oxygen / VIE Tanks (Boiling): Hospitals store large oxygen reserves as a cryogenic liquid at -183°C inside vacuum-insulated vessels. As gas is drawn into the hospital pipeline, liquid oxygen absorbs ambient heat through vaporizer coils and boils into gas.',
+            'Steam Autoclaves (Pressure-Elevated Boiling): Sterilizers raise chamber pressure to ~200 kPa gauge (~30 psi), pushing water’s boiling point up to 121°C–134°C so high-energy steam can sterilize reusable respiratory components without boiling dry at 100°C.'
+          ]
+        },
+        {
+          type: 'subheading',
+          text: 'Application Note: Freezing Gas Cylinders and Connections'
+        },
+        {
+          type: 'bmet-note',
+          text:
+            'You may have experienced a rapidly emptying N₂O or CO₂ cylinder freezing the tank and gas ' +
+            'connections. What is actually happening? Inside these cylinders, the contents are a ' +
+            'combination of liquid and gas (the reasons for which will be explored later, as they relate ' +
+            'directly to critical temperature). When the valve is closed, the liquid and gas phases sit ' +
+            'at equilibrium. The moment gas escapes rapidly, that sudden loss of pressure drops the ' +
+            'liquid’s boiling point below its current temperature—causing it to boil violently throughout ' +
+            'its entire volume to replace the lost vapor. Because fast-moving molecules carry kinetic ' +
+            'energy away as they transition into vapor, the remaining liquid cools dramatically and ' +
+            'draws heat out of the cylinder walls, regulator connections, and surrounding air.'
         }
       ]
     },
