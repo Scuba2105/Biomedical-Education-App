@@ -124,9 +124,14 @@ export const lesson1GasProperties = {
         {
           type: 'paragraph',
           text:
-            'It seems obvious that oxygen and medical air exist as gases at room temperature, but ' +
-            'why are they even in the gaseous state. The answer comes down to two physical properties ' +
-            'of the substance: boiling point and critical temperature.'
+            'Temperature is a concept we are all familiar with: at an everyday level, it measures the ' +
+            'relative warmth or coolness of an object. However, as we have already discussed, temperature ' +
+            'also reflects the average kinetic energy of the molecules within a substance. This gives us ' +
+            "two ways to view temperature. In a clinical setting, taking a patient's temperature gives " +
+            'clinicians a macro-level indication of warmth or coolness to aid monitoring and diagnosis. ' +
+            'While we can view medical gases the same way, examining temperature from the molecular ' +
+            'perspective provides a far more intuitive understanding of states of matter, phase changes, ' +
+            'and how thermal energy drives gas behavior.'
         }
       ]
     },
