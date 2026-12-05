@@ -48,6 +48,36 @@ export const lesson1GasProperties = {
       ]
     },
     // =========================================================================
+    // STEP: Changes of State
+    // =========================================================================
+    {
+      id: 'changes-of-state',
+      title: 'Changes of State',
+      type: 'theory',
+      labId: 'changes-of-state-lab',
+      blocks: [
+        {
+          type: 'paragraph',
+          text:
+            'Following from our discussion of states of matter, the physical state of a substance is ' +
+            'determined by the balance between the kinetic energy of its molecules and the potential ' +
+            'energy stored in its molecular bonds. Changing between solid, liquid, and gas is something ' +
+            'we observe every day—such as freezing liquid water into ice or boiling it into steam. ' +
+            'These phase transitions occur when an external energy source adds or removes heat, shifting ' +
+            'the balance between molecular kinetic energy and bond potential energy. The primary changes ' +
+            'of state are:'
+        },
+        {
+          type: 'list',
+          items: [
+            'Melting & Freezing (Solid ↔ Liquid): Adding heat to solids can break rigid lattice bonds to form a liquid; removing heat from liquids allows molecules to bond to form a solid.',
+            'Boiling, Evaporation & Condensation (Liquid ↔ Gas): Liquids turn into gas either slowly at the surface through evaporation, or rapidly throughout the liquid by boiling if enough heat is added; removing heat changes gas into liquid through condensation.',
+            'Sublimation & Deposition (Solid ↔ Gas): Transitioning directly between solid and gas without passing through a liquid phase.'
+          ]
+        }
+      ]
+    },
+    // =========================================================================
     // STEP: WHY ARE MEDICAL GASES IN A GASEOUS STATE?
     // =========================================================================
     {
@@ -77,10 +107,10 @@ export const lesson1GasProperties = {
         {
           type: 'paragraph',
           text:
-            'Every substance also has a critical temperature—a thermal ceiling above which no ' +
-            'amount of pressure can force it into a liquid. Because oxygen (-118°C) and nitrogen ' +
-            '(-147°C) have critical temperatures far below ambient room temperature, compressing ' +
-            'them inside a cylinder simply packs them into a dense, high-pressure gas.'
+            'Every substance also has a critical temperature—a thermal ceiling above which it cannot be forced ' +
+            'into a liquid. Because oxygen (-118°C) and nitrogen (-147°C) have critical temperatures far below ' +
+            'ambient room temperature, compressing them inside a cylinder simply packs them into a dense, ' +
+            'high-pressure gas.'
         },
         {
           type: 'list',
@@ -132,11 +162,11 @@ export const lesson1GasProperties = {
         {
           type: 'paragraph',
           text:
-                'However, an easier way to understand pressure is through the kinetic energy of gas molecules. ' +
-                'These molecules are in constant, high-speed random motion, and the average kinetic energy of ' +
-                'these molecules is represented by temperature. Pressure, by contrast, is the macroscopic property that ' +
-                'quantifies the total kinetic energy per unit volume. From this perspective, we can see that ' +
-                'pressure can be changed in three ways:'
+            'However, an easier way to understand pressure is through the kinetic energy of gas molecules. ' +
+            'These molecules are in constant, high-speed random motion, and the average kinetic energy of ' +
+            'these molecules is represented by temperature. Pressure, by contrast, is the macroscopic property that ' +
+            'quantifies the total kinetic energy per unit volume. From this perspective, we can see that ' +
+            'pressure can be changed in three ways:'
         },
         {
           type: 'list',
