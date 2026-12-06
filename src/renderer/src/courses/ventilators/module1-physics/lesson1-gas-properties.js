@@ -93,6 +93,12 @@ export const lesson1GasProperties = {
             'Dry Ice Shipping (Sublimation): Carbon dioxide is stored as a solid at -78.5°C and sublimates directly into gas at room temperature. This allows pathology labs, pharmacies and blood banks to keep samples cold during transport without potential for water damage. Understanding this completely requires some more advanced concepts discussed in later lessons.'
           ]
         },
+         {
+          type: 'paragraph',
+          text:
+            'To discuss changes of state in more detail, we will need to introduce some additional concepts and ' + 
+            'properties of matter. These will be covered from the next lesson.'
+        },
         {
           type: 'subheading',
           text: 'Application Note: Freezing Gas Cylinders and Connections'
@@ -113,25 +119,45 @@ export const lesson1GasProperties = {
       ]
     },
     // =========================================================================
-    // STEP: Temperature and Thermal Energy
+    // STEP 3: Temperature
     // =========================================================================
     {
-      id: 'temperature-and-thermal-energy',
-      title: 'temperature and Thermal Energy',
+      id: 'temperature',
+      title: 'Temperature',
       type: 'theory',
-      labId: '',
+      labId: 'temperature-speed-lab',
       blocks: [
         {
           type: 'paragraph',
           text:
-            'Temperature is a concept we are all familiar with: at an everyday level, it measures the ' +
-            'relative warmth or coolness of an object. However, as we have already discussed, temperature ' +
-            'also reflects the average kinetic energy of the molecules within a substance. This gives us ' +
-            "two ways to view temperature. In a clinical setting, taking a patient's temperature gives " +
-            'clinicians a macro-level indication of warmth or coolness to aid monitoring and diagnosis. ' +
-            'While we can view medical gases the same way, examining temperature from the molecular ' +
-            'perspective provides a far more intuitive understanding of states of matter, phase changes, ' +
-            'and how thermal energy drives gas behavior.'
+            'Clinically, temperature measures a patient’s relative warmth or coolness to aid ' +
+            'monitoring and diagnosis. In physics of matter, however, it is much more useful to ' +
+            'view temperature at the molecular level—where it represents the average kinetic ' +
+            'energy of the molecules within a substance.'
+        },
+        {
+          type: 'subheading',
+          text: 'Molecular Speed Distribution'
+        },
+        {
+          type: 'paragraph',
+          text:
+            'Because temperature reflects only the average kinetic energy of billions of colliding ' +
+            'molecules, individual molecules do not all move at the same speed. Instead, they form ' +
+            'an asymmetric, bell-shaped speed distribution curve. The peak marks the most probable ' +
+            'speed, while the right-hand tail represents fast-moving outlier molecules. As ' +
+            'temperature rises, the peak shifts to higher speeds and the curve widens; as ' +
+            'temperature drops, the peak shifts toward zero and narrows.'
+        },
+        {
+          type: 'bmet-note',
+          text:
+            'This speed distribution directly explains the phase behaviors from the previous topic: ' +
+            'even in a 20°C room—well below water’s 100°C boiling point—the high-speed outliers in ' +
+            'the right-hand tail carry enough kinetic energy to break surface bonds and evaporate. ' +
+            'Warming a ventilator humidifier chamber shifts the entire curve to the right, ' +
+            'dramatically increasing the number of molecules fast enough to vaporize into the ' +
+            'inspiratory gas.'
         }
       ]
     },
@@ -166,7 +192,7 @@ export const lesson1GasProperties = {
           type: 'paragraph',
           text:
             'However, an easier way to understand pressure is through the kinetic energy of gas molecules. ' +
-            'These molecules are in constant, high-speed random motion, and the average kinetic energy of ' +
+            'These molecules are in constant, high-speed random motion, and as discussed in the previous lesson, the average kinetic energy of ' +
             'these molecules is represented by temperature. Pressure, by contrast, is the macroscopic property that ' +
             'quantifies the total kinetic energy per unit volume. From this perspective, we can see that ' +
             'pressure can be changed in three ways:'
