@@ -1,6 +1,6 @@
-export const lesson1GasProperties = {
-  id: 'lesson-1-gas-properties',
-  title: '1. Gas Properties & Behavior',
+export const lessonMatterPhysics = {
+  id: 'lesson-matter-physics',
+  title: '1. Physics of Matter',
   steps: [
     // =========================================================================
     // STEP 1: States of Matter
@@ -13,10 +13,10 @@ export const lesson1GasProperties = {
         {
           type: 'paragraph',
           text:
-            'Matter exists in three primary states: solid, liquid, and gas. The physical properties ' +
+            'Most matter exists in three primary states: solid, liquid, and gas. The physical properties ' +
             'of each state depend on the balance between intermolecular forces and kinetic theory, ' +
             'which states that all atoms and molecules are in constant motion. These concepts will ' +
-            'recur throughout later lessons on gas properties and behavior.'
+            'recur throughout later lessons on matter properties and behavior.'
         },
         {
           type: 'paragraph',
@@ -25,15 +25,27 @@ export const lesson1GasProperties = {
             'rigid bonds lock molecules into a fixed shape and volume, limiting their movement to ' +
             'tiny vibrations. Liquids sit in the middle—intermolecular forces are weak enough for ' +
             'molecules to slide past one another and flow, yet strong enough to maintain a fixed volume. ' +
-            'We will cover liquid properties in more detail in another lesson; for now, we will focus on gases.'
-        },
-        {
-          type: 'paragraph',
-          text:
             'Gases have the weakest intermolecular forces of all three states, meaning almost all of ' +
             'their internal energy exists as molecular kinetic energy. Because molecules move freely ' +
             'without attractive bonds holding them together, gases are highly compressible, flow ' +
             'easily, and expand to completely fill any container they occupy.'
+        },
+        {
+          type: 'subheading',
+          text: 'Key Points'
+        },
+        {
+          type: 'list',
+          items: [
+            'Kinetic theory states that all matter is made of atoms and molecules in constant motion.',
+            'Solids have a fixed shape and volume due to strong molecular bonds.',
+            'Liquids have a fixed volume but take the shape of their container.',
+            'Gases have no fixed shape or volume and are highly compressible.'
+          ]
+        },
+        {
+          type: 'subheading',
+          text: 'Application Note'
         },
         {
           type: 'bmet-note',
@@ -147,16 +159,18 @@ export const lesson1GasProperties = {
             'an asymmetric, bell-shaped speed distribution curve. The peak marks the most probable ' +
             'speed, while the right-hand tail represents fast-moving outlier molecules. As ' +
             'temperature rises, the peak shifts to higher speeds and the curve widens; as ' +
-            'temperature drops, the peak shifts toward zero and narrows.'
+            'temperature drops, the peak shifts toward zero and the curve narrows. The interactive ' +
+            'lab exercise in trhe right pane allows you to visualize this distribution and explore ' +
+            'how temperature affects the molecular speed distribution.'
         },
         {
           type: 'bmet-note',
           text:
-            'This speed distribution directly explains the phase behaviors from the previous topic: ' +
+            'This speed distribution directly explains the phase behaviors of humidification: ' +
             'even in a 20°C room—well below water’s 100°C boiling point—the high-speed outliers in ' +
             'the right-hand tail carry enough kinetic energy to break surface bonds and evaporate. ' +
             'Warming a ventilator humidifier chamber shifts the entire curve to the right, ' +
-            'dramatically increasing the number of molecules fast enough to vaporize into the ' +
+            'dramatically increasing the number of molecules fast enough to evaporate into the ' +
             'inspiratory gas.'
         }
       ]
@@ -166,7 +180,7 @@ export const lesson1GasProperties = {
     // =========================================================================
     {
       id: 'what-is-pressure',
-      title: 'What is Pressure?',
+      title: 'Pressure',
       type: 'theory',
       labId: 'kinetic-pressure-sim', // Future interactive gas particle sandbox
       blocks: [
