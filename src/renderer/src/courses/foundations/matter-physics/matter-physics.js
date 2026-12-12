@@ -187,6 +187,15 @@ export const lessonMatterPhysics = {
             'Warming a ventilator humidifier chamber shifts the entire curve to the right, ' +
             'dramatically increasing the number of molecules fast enough to evaporate into the ' +
             'inspiratory gas.'
+        },
+        {
+          type: 'image',
+          src: '/images/module-1/pressure-regulator.jpg',
+          alt: '950 ANZ Humidifier',
+          caption:
+            'Figure 1.2: 950 ANZ Humidifier, which received dry inspiratory gas on the right. The ' +
+            'water chamber warms and humidifies thecd gas before it reaches the patient. This process ' +
+            'helps prevent airway drying and maintains mucociliary function.'
         }
       ]
     },
