@@ -1,4 +1,5 @@
 import PropTypes from 'prop-types'
+import { LAB_REGISTRY } from '../../shared-labs/registry'
 
 function renderBlock(block, index) {
   switch (block.type) {
@@ -49,7 +50,7 @@ function renderBlock(block, index) {
 
 export default function SplitWorkspace({
   step,
-  labRegistry = {},
+  labRegistry = LAB_REGISTRY,
   onPrev,
   onNext,
   hasPrev,
@@ -67,6 +68,7 @@ export default function SplitWorkspace({
   }
 
   const ActiveLab = step.labId ? labRegistry[step.labId] : null
+  console.log(ActiveLab)
 
   return (
     <main className="workspace-container">

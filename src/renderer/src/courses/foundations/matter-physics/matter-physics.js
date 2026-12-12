@@ -9,6 +9,7 @@ export const lessonMatterPhysics = {
       id: 'states-of-matter',
       title: 'States of Matter',
       type: 'theory',
+      labId: 'states-of-matter-lab',
       blocks: [
         {
           type: 'paragraph',
@@ -42,6 +43,14 @@ export const lessonMatterPhysics = {
             'Liquids have a fixed volume but take the shape of their container.',
             'Gases have no fixed shape or volume and are highly compressible.'
           ]
+        },
+        {
+          type: 'paragraph',
+          text:
+            'The following interactive lab allows you to explore the molecular motion of solids, liquids, ' +
+            'and gases. It is simply aimed to help in building a mental model of molecular motion and the ' +
+            'states of matter discussed in this lesson, but is far from a realistic simulation. The impact ' +
+            'of temperature on molecular motion will be explored in more detail in later lessons.'
         },
         {
           type: 'subheading',
