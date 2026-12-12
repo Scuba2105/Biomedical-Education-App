@@ -100,7 +100,7 @@ export default function SplitWorkspace({
         </section>
 
         {/* Right Sub-Pane: Pluggable Interactive Canvas */}
-        <section className={ActiveLab ? 'sandbox-pane' : 'sandbox-pane empty'}>
+        <section className="sandbox-pane">
           {ActiveLab ? (
             <ActiveLab />
           ) : (

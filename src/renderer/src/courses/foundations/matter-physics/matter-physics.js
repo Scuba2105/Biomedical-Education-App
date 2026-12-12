@@ -190,12 +190,12 @@ export const lessonMatterPhysics = {
         },
         {
           type: 'image',
-          src: '/images/module-1/pressure-regulator.jpg',
+          src: '/images/module-1/humidifier.jpg',
           alt: '950 ANZ Humidifier',
           caption:
-            'Figure 1.2: 950 ANZ Humidifier, which received dry inspiratory gas on the right. The ' +
-            'water chamber warms and humidifies thecd gas before it reaches the patient. This process ' +
-            'helps prevent airway drying and maintains mucociliary function.'
+            'Figure 1.2: 950 ANZ Humidifier, which receives dry inspiratory gas on the right. The ' +
+            'water chamber warms and humidifies the gas before it reaches the patient through the tubing ' +
+            'circuit on the left. This process helps prevent airway drying and maintains mucociliary function.'
         }
       ]
     },
