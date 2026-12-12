@@ -152,9 +152,11 @@ export const lessonMatterPhysics = {
           type: 'paragraph',
           text:
             'Clinically, temperature measures a patient’s relative warmth or coolness to aid ' +
-            'monitoring and diagnosis. In physics of matter, however, it is much more useful to ' +
-            'view temperature at the molecular level—where it represents the average kinetic ' +
-            'energy of the molecules within a substance.'
+            'monitoring and diagnosis. This is one viewpoint, and something we will address in much ' +
+            'more detail in other modules. In physics of matter, however, while temperature still represents ' +
+            'relative warmth or coolness, it is much more useful to view temperature at the molecular ' +
+            'level. From this perspective, temperature represents the average kinetic energy of the molecules ' +
+            'within the matter.'
         },
         {
           type: 'subheading',
@@ -163,14 +165,18 @@ export const lessonMatterPhysics = {
         {
           type: 'paragraph',
           text:
-            'Because temperature reflects only the average kinetic energy of billions of colliding ' +
-            'molecules, individual molecules do not all move at the same speed. Instead, they form ' +
-            'an asymmetric, bell-shaped speed distribution curve. The peak marks the most probable ' +
-            'speed, while the right-hand tail represents fast-moving outlier molecules. As ' +
-            'temperature rises, the peak shifts to higher speeds and the curve widens; as ' +
+            'Temperature reflects the average kinetic energy of billions of colliding ' +
+            'molecules, which leads to the following observation: individual molecules do not all move at ' +
+            'the same speed. Instead, they form an asymmetric, bell-shaped speed distribution curve. The ' +
+            'peak marks the most probable speed, while the right-hand tail represents fast-moving outlier ' +
+            'molecules. As temperature rises, the peak shifts to higher speeds and the curve widens; as ' +
             'temperature drops, the peak shifts toward zero and the curve narrows. The interactive ' +
-            'lab exercise in trhe right pane allows you to visualize this distribution and explore ' +
+            'lab exercise in the right pane allows you to visualize this distribution and explore ' +
             'how temperature affects the molecular speed distribution.'
+        },
+        {
+          type: 'subheading',
+          text: 'Application Note'
         },
         {
           type: 'bmet-note',
