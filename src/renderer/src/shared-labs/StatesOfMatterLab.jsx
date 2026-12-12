@@ -186,16 +186,22 @@ export default function StatesOfMatterLab() {
   return (
     <div className="lab-card">
       <div className="lab-header">
-        <h3 className="lab-tag">States of Matter Explorer</h3>
+        <span className="lab-tag">INTERACTIVE STATES OF MATTER</span>
+        <h3>States of Matter Explorer</h3>
+        <p>
+          Change the state of matter to observe how molecules behave in solid, liquid, and gas
+          states. You can also adjust the temperature to gain insight into its effect on
+          molecular motion.
+        </p>
       </div>
 
       {/* 3-State Selector */}
-      <div className="toggle-group-3">
+      <div className="lab-btn-group">
         {['solid', 'liquid', 'gas'].map((stateKey) => (
           <button
             key={stateKey}
             type="button"
-            className={`toggle-btn ${matterState === stateKey ? 'active' : ''}`}
+            className={`lab-btn-item ${matterState === stateKey ? 'active' : ''}`}
             onClick={() => setMatterState(stateKey)}
           >
             {STATE_CONFIG[stateKey].label}

@@ -113,7 +113,7 @@ export default function ChangesOfStateLab() {
   return (
     <div className="lab-card">
       <div className="lab-header">
-        <span className="lab-tag">INTERACTIVE PHASE CHANGE LAB</span>
+        <span className="lab-tag">INTERACTIVE PHASE CHANGES</span>
         <h3>Heating Curve &amp; Latent Heat</h3>
         <p>
           Add thermal energy to observe when heat raises temperature vs. when it breaks
@@ -122,7 +122,7 @@ export default function ChangesOfStateLab() {
       </div>
 
       {/* Quick Preset Stage Buttons */}
-      <div className="preset-row">
+      <div className="lab-btn-group">
         {[
           { label: 'Solid', heat: 20 },
           { label: 'Melting', heat: 210 },
@@ -133,7 +133,7 @@ export default function ChangesOfStateLab() {
           <button
             key={preset.label}
             type="button"
-            className={`preset-pill ${info.label.includes(preset.label) ? 'active' : ''}`}
+            className={`lab-btn-item ${info.label.includes(preset.label) ? 'active' : ''}`}
             onClick={() => setHeatAdded(preset.heat)}
           >
             {preset.label}
@@ -214,14 +214,7 @@ export default function ChangesOfStateLab() {
           />
 
           {/* Active Position Indicator */}
-          <circle
-            cx={markerX}
-            cy={markerY}
-            r="6"
-            fill="#38bdf8"
-            stroke="#ffffff"
-            strokeWidth="2"
-          />
+          <circle cx={markerX} cy={markerY} r="6" fill="#38bdf8" stroke="#ffffff" strokeWidth="2" />
         </svg>
       </div>
 
