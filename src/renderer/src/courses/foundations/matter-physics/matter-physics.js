@@ -197,7 +197,7 @@ export const lessonMatterPhysics = {
       id: 'what-is-pressure',
       title: 'Pressure',
       type: 'theory',
-      labId: 'kinetic-pressure-sim', // Future interactive gas particle sandbox
+      labId: 'kinetic-pressure-lab',
       blocks: [
         {
           type: 'paragraph',
